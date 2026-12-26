@@ -1,0 +1,4 @@
+﻿FlightAI check-in policy.
+Online check-in opens 48 hours before departure.
+For international flights, online check-in closes 90 minutes before departure.
+Airport counters close 60 minutes before departure.

@@ -1,0 +1,4 @@
+﻿FlightAI SkyPoints loyalty programme.
+Members earn 1 SkyPoint for every dollar spent on tickets.
+20,000 SkyPoints can be exchanged for a free domestic ticket.
+SkyPoints expire after 3 years.

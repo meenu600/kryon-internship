@@ -1,0 +1,5 @@
+﻿FlightAI refund and changes policy.
+Tickets can be cancelled free of charge within 24 hours of booking.
+After that, cancellations cost 100 dollars.
+Refunds are paid to the original payment method within 10 working days.
+Changing the name on a ticket costs 25 dollars and must be done at least 48 hours before departure.

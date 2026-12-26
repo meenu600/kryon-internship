@@ -1,0 +1,4 @@
+﻿FlightAI pets policy.
+Small pets in carriers can travel in the cabin for 60 dollars.
+Pets over 8 kg must travel as cargo.
+Service dogs travel free of charge in the cabin with the right documents.
